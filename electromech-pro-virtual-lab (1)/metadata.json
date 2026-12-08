@@ -1,0 +1,6 @@
+{
+  "name": "ElectroMech Pro Virtual Lab",
+  "description": "An all-in-one, browser-based engineering virtual lab featuring an electronics circuit & oscilloscope simulator, mechanical testing machine & beam simulator, Arduino Uno workbench with Web Serial API, engineering calculators, and guided experiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
